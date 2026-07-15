@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Smart Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📚 Smart Study Planner</h1>
+    <p>Plan your study schedule easily</p>
+
+
+    <div class="input-box">
+
+        <input type="date" id="date">
+
+        <input type="text" id="subject" placeholder="Enter Subject">
+
+        <button onclick="addTask()">Add Task</button>
+
+    </div>
+
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Subject</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+
+        <tbody id="taskList">
+
+        </tbody>
+
+
+    </table>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
